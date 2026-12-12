@@ -19,9 +19,6 @@ Restore your new iPhone from an iCloud or computer backup of your old one. HSA L
 **How do I give my records to my HSA provider or my accountant?**
 Go to Expenses, then Export. Choose CSV, or CSV + Receipts for a ZIP file with all your receipt images. Each receipt file name is listed in the spreadsheet.
 
-**Can I lock the app?**
-Yes. Turn on the lock in Settings to require Face ID, Touch ID, or your passcode.
-
 **Is this tax or medical advice?**
 No. HSA Ledger helps you keep records. Check eligibility rules with your HSA provider or a tax professional.
 

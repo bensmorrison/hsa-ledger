@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # HSA Ledger Privacy Policy
 
-Effective December 10, 2026
+Effective December 12, 2026
 
 HSA Ledger is a personal app for keeping track of Health Savings Account (HSA) expenses and receipts. It is built to keep your information on your own devices.
 
@@ -34,10 +34,6 @@ When you scan or import a receipt, the app reads its text using Apple's on-devic
 
 - **Camera:** used only when you take a photo of a receipt or a person.
 - **Photos and Files:** the system picker gives the app only the items you choose. The app cannot see the rest of your library.
-
-## Face ID and passcode lock
-
-If you turn on the optional lock, the app asks iOS to confirm it is you with Face ID, Touch ID, or your device passcode. The app never sees or stores your biometric data. Apple handles it.
 
 ## Apple Watch, widgets, and the share extension
 
